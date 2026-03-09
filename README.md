@@ -1,5 +1,7 @@
 [![Solved.ac
-프로필](http://mazassumnida.wtf/api/generate_badge?boj=annieho)](https://solved.ac/annieho)
+프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=annieho)](https://solved.ac/annieho)
+![mazandi profile](http://mazandi.herokuapp.com/api?handle=annieho&theme=warm)
+
 
 - 👋 Hi, I’m @HyunProgrammer
 - 👀 I’m interested in Computer Vision 
