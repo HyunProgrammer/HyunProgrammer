@@ -5,9 +5,9 @@
 
 
 - 👋 Hi, I’m @HyunProgrammer
-- 👀 I’m interested in Computer Vision 
-- 🌱 I’m currently learning Problem Solving
-- 💞️ I’m looking to collaborate on app making
+- 👀 I’m interested in Traffic Engineering
+- 🌱 I’m currently learning UAM Operations
+- 💞️ I’m looking to collaborate on Traffic Simulation
 - 📫 How to reach me : annieho@naver.com
 
 <!---
